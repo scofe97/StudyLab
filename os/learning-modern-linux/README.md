@@ -8,7 +8,6 @@
 
 | 문서 | 경로 |
 |---|---|
-| 실습 기록 (장면별 예측·관측·해석) | `~/runners-high/write/02_os/project/learning-modern-linux-lab/` |
 | 책 정독 노트 | `~/runners-high/write/02_os/book/learning-modern-linux/` |
 | 명령 참조 시트 (journalctl·rsyslog·logrotate) | `~/runners-high/write/02_os/docs/cmd/service/` |
 
