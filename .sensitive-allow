@@ -41,3 +41,5 @@ compute@developer\.gserviceaccount\.com$
 ^PASSWORD=not\-a\-real\-secret$
 ^tokens:\ max$
 ^tokens\ =\ b\.max$
+# GCP 학습 인프라 실습 서브넷(k8s-cluster 10.200.0.0/24, net-lab 10.201.0.0/24)
+^10\.(200|201)\.

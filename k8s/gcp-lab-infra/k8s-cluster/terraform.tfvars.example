@@ -1,0 +1,25 @@
+# 실제 값은 복사한 terraform.tfvars(gitignored)에만 넣고 커밋하지 않는다.
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+zone       = "us-central1-a"
+
+# 서브넷·스케일
+subnet_cidr  = "10.200.0.0/24"
+worker_count = 1
+
+# VM 사양
+bastion_machine_type = "e2-small"
+bastion_disk_size_gb = 20
+master_machine_type  = "e2-medium"
+master_disk_size_gb  = 30
+worker_machine_type  = "e2-standard-4"
+worker_disk_size_gb  = 40
+
+# 비용·격리·접근 토글
+use_spot_worker    = true
+enable_airgap      = false
+allow_node_iap_ssh = false
+
+# 일일 자동 종료 (18:00 UTC == 03:00 KST, UTC+9, DST 없음)
+enable_auto_stop   = true
+auto_stop_calendar = "*-*-* 18:00:00 UTC"

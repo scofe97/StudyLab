@@ -14,6 +14,7 @@
 | `net/ssh-bbs` | `ssh 닉@호스트` 로 어디서든 들어오는 레트로 BBS(채팅방·게시판·자료실·도어 게임)를 Go 로 만들며 SSH·터미널·포트 포워딩·노드 간 복제를 배우는 실습입니다. 지금은 로드맵만 있습니다. | (새 lab) |
 | `k8s/k8s-in-action` | 《Kubernetes in Action, 2판》(Marko Lukša, Manning)을 따라가며 손으로 만든 실습 코드 저장소입니다. | `k8s_in_action` |
 | `k8s/networking-and-kubernetes` | 노트 문서 `01-04.패킷 캡처 실습` 의 다섯 절을 이 맥북에서 실제로 돌리기 위한 폴더입니다. | `networking-and-kubernetes-lab` |
+| `k8s/gcp-lab-infra` | K8s(`kubeadm` 3VM)·PKI/mTLS·리눅스 네트워크(`containerlab` 1VM) 실습용 GCP Terraform 인프라 모듈(`k8s-cluster/`·`net-lab/`)입니다. | (새 lab) |
 | `jvm/jvm-practice` | 《JVM 밑바닥까지 파헤치기》(저우즈밍) 챕터별 실습 모듈을 모은다. | `jvm-practice` |
 | `jvm/thread-per-request` | 요청당 스레드(Spring 플랫폼·가상 스레드)와 Go 를 같은 부하(작은 요청 대량·느린 요청·큰 응답)로 재어 비교합니다. | `thread-per-request` |
 | `arch/gateway` | HTTP 리버스 프록시에서 시작해 API 게이트웨이까지, raw Netty 위에 단계별로 짓는 학습 랩입니다. | `gateway-lab` |
