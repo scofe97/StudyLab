@@ -1,0 +1,4 @@
+load("//tools:defs.bzl", "lab_files")
+
+# 코드가 없는 실습이라 파일 묶음만 둔다. 실습은 OrbStack 머신 안에서 셸 명령으로 진행한다.
+lab_files()

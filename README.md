@@ -19,6 +19,7 @@
 | `jvm/thread-per-request` | 요청당 스레드(Spring 플랫폼·가상 스레드)와 Go 를 같은 부하(작은 요청 대량·느린 요청·큰 응답)로 재어 비교합니다. | `thread-per-request` |
 | `arch/gateway` | HTTP 리버스 프록시에서 시작해 API 게이트웨이까지, raw Netty 위에 단계별로 짓는 학습 랩입니다. | `gateway-lab` |
 | `arch/hub` | 두 외부 시스템 사이에서 요청을 옮기는 연동 허브를 단계별로 짓는 학습 랩입니다. | `hub-lab` |
+| `os/learning-modern-linux` | 『Learning Modern Linux』 정독 노트가 적은 동작을 OrbStack 의 Debian 12·Rocky 9 머신에서 예측하고 확인합니다. 첫 실습은 8장 로그 한 줄의 흐름(journald·rsyslog·logrotate)입니다. | (새 lab) |
 | `ai/flats` | gosuda/flats(v0.9.1) 실습 저장소. | `flats-lab` |
 
 ## 빌드 및 시험
