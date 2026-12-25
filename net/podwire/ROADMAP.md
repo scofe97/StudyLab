@@ -153,7 +153,7 @@ Go 학습 자체를 목표로 잡진 않았다. 위 표는 "이 기능에서 이
 - [ ] kind 노드 이미지가 arm64 이고 `podCIDR` 가 노드마다 할당되는지 (`--allocate-node-cidrs`)
 - [ ] OrbStack 커널 `7.0.14` 에서 TC eBPF attach 와 `bpf2go` 산출물이 도는지 (BTF 는 있음)
 - [ ] kind 노드(컨테이너) 안에서 WireGuard 장치를 만들 수 있는지 — 노드 컨테이너의 capability 확인. 안 되면 F-18 는 OrbStack VM 2대 사이에서
-- [x] ~~Go module 경로~~ — 해소. `~/study/podwire` 독립 저장소라 StduyWrite 와 무관하다 (2026-09-05 확인)
+- [x] ~~Go module 경로~~ — 해소. `~/study/podwire` 독립 저장소라 StudyWrite 와 무관하다 (2026-09-05 확인)
 
 ## 8. 폴더 배치
 
