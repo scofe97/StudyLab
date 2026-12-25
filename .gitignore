@@ -27,3 +27,11 @@ net/npg/cmd/npgwatch/npgwatch
 net/npg/cmd/provd/provd
 net/npg/cmd/tftpd/tftpd
 net/npg/cmd/tftpget/tftpget
+
+# Terraform 로컬 상태·캐시·변수·플랜
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.tfplan

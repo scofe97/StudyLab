@@ -1,0 +1,18 @@
+# .terraform/·*.tfstate*·*.tfvars·*.tfplan 은 제외하고 소스·문서·lockfile 만 묶는다.
+filegroup(
+    name = "files",
+    srcs = glob(
+        [
+            "**/*.tf",
+            "**/*.sh",
+            "**/*.md",
+            "**/*.example",
+            "**/.terraform.lock.hcl",
+        ],
+        allow_empty = True,
+        exclude = [
+            ".terraform/**",
+            "**/.terraform/**",
+        ],
+    ),
+)

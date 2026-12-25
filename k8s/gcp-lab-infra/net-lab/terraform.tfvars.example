@@ -1,0 +1,13 @@
+# 실제 값은 복사한 terraform.tfvars(gitignored)에만 넣고 커밋하지 않는다.
+project_id = "your-gcp-project-id"
+region     = "us-central1"
+zone       = "us-central1-a"
+
+# 서브넷·VM 사양
+subnet_cidr  = "10.201.0.0/24"
+machine_type = "e2-standard-2"
+disk_size_gb = 30
+
+# 일일 자동 종료 (18:00 UTC == 03:00 KST, UTC+9, DST 없음)
+enable_auto_stop   = true
+auto_stop_calendar = "*-*-* 18:00:00 UTC"
